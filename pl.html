@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CUE Divider – polityka prywatności i pomoc</title>
+<meta name="description" content="Polityka prywatności i pomoc dla CUE Divider, programu dla Windows, który dzieli albumy z plikiem CUE na utwory FLAC.">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+  <img src="logo.png" alt="">
+  <div>
+    <h1>CUE Divider</h1>
+    <p>Dzieli albumy z plikiem CUE na osobne utwory FLAC w Windows 11. <a href="index.html" lang="en">In English</a></p>
+  </div>
+</header>
+
+<h2 id="privacy">Polityka prywatności</h2>
+<p><strong>Ostatnia zmiana:</strong> 2 grudnia 2026</p>
+<p class="note">CUE Divider nie zbiera, nie przechowuje i nie udostępnia danych osobowych oraz nie łączy się z internetem. Nie ma kont, reklam ani analityki.</p>
+<p>Okno „Postaw mi kawę” ma dwa odnośniki do serwisów z darowiznami (buycoffee.to i buymeacoffee.com). Otwierają się w przeglądarce dopiero po kliknięciu, a serwisy te działają według własnych zasad ochrony prywatności. Darowizna jest dobrowolna i niczego w programie nie odblokowuje.</p>
+
+<h3>1. Dane zbierane przez program</h3>
+<p>Żadne. Twoja muzyka, jej tytuły i nazwy plików zostają na Twoim komputerze. Program nie wysyła niczego autorowi ani nikomu innemu.</p>
+
+<h3>2. Dane zapisywane na komputerze</h3>
+<div class="table"><table>
+<tr><th>Co</th><th>Gdzie</th></tr>
+<tr><td>Ustawienia, np. folder zapisu, wzór nazw plików, poziom kompresji, motyw i język</td><td><code>settings.json</code> w folderze danych programu, który prowadzi dla niego Windows</td></tr>
+<tr><td>Utworzone utwory FLAC z tagami i okładką</td><td>Wybrany folder zapisu (domyślnie <code>Muzyka\CUE Divider</code>) albo podfolder albumu obok oryginału, jeśli tak wybierzesz</td></tr>
+</table></div>
+<p>W trakcie podziału niedokończone utwory są plikami tymczasowymi w folderze zapisu. Dostają właściwe nazwy, gdy album przejdzie sprawdzenie, a po błędzie lub anulowaniu są usuwane. Jeśli w trakcie zabraknie prądu, mogą zostać pliki z końcówką <code>.tmp</code>; można je skasować.</p>
+<p>Program nie prowadzi historii otwieranych albumów ani dziennika. Odinstalowanie usuwa ustawienia. Utworzone utwory zostają, podobnie jak ikona na pulpicie, jeśli utworzysz ją w Ustawieniach.</p>
+
+<h3>3. Pliki otwierane przez program</h3>
+<p>Jeśli dodasz albumy z folderu udostępnionego w Twojej sieci, Windows odczytuje je stamtąd, a program nigdzie dalej ich nie wysyła.</p>
+<p>Program czyta dodane przez Ciebie pliki i foldery oraz szuka obok nich pliku CUE, pliku z dźwiękiem i okładki. Działa jako aplikacja klasyczna z pełnym dostępem do Twojego konta użytkownika (Windows nazywa to „pełnym zaufaniem”). Potrzebuje tego do działania bibliotek dźwiękowych oraz do odczytu i zapisu muzyki w wybranych folderach. Nie zmienia ani nie usuwa plików źródłowych. Nie korzysta z lokalizacji, kontaktów, kamery ani mikrofonu.</p>
+
+<h3>4. Microsoft</h3>
+<p>Program jest rozprowadzany przez Microsoft Store i używa składników systemu Windows. Microsoft może przetwarzać dane o instalacjach, aktualizacjach i awariach na podstawie własnych zasad ochrony prywatności i Twoich ustawień prywatności w Windows. Autor dostaje w Partner Center zbiorcze statystyki i raporty awarii. Sam program niczego do nich nie dodaje.</p>
+
+<h3>5. Dzieci</h3>
+<p>Program nie jest kierowany do dzieci i nie zbiera danych od nikogo, także od dzieci.</p>
+
+<h3>6. Zmiany</h3>
+<p>Jeśli zmienią się funkcje programu, polityka zostanie zaktualizowana przed wydaniem nowej wersji. Data na górze wskazuje ostatnią wersję. W razie rozbieżności rozstrzyga tekst angielski.</p>
+
+<h2 id="support">Pomoc i kontakt</h2>
+<p>Autor: Tomasz Masłowski, <a href="mailto:tomek.maselko@gmail.com">tomek.maselko@gmail.com</a></p>
+<p>Zgłaszając problem, napisz, w jakim formacie jest album (FLAC, WAV, APE czy WavPack), i podaj dokładny komunikat programu. Pomaga dołączony plik <code>.cue</code>. Nie wysyłaj muzyki.</p>
+<p>Aby wypróbować program bez własnych plików, pobierz <a href="cue-divider-sample-album.zip">album próbny</a> (2 MB, muzyka wygenerowana, można jej swobodnie używać).</p>
+
+<footer>© 2026 Tomasz Masłowski. Strona nie używa plików cookie. Działa na GitHub Pages; GitHub może zapisywać adresy IP odwiedzających ze względów bezpieczeństwa, według własnych zasad ochrony prywatności.</footer>
+</main>
+</body>
+</html>

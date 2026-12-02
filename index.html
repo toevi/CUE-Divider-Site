@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CUE Divider – Privacy Policy and support</title>
+<meta name="description" content="Privacy policy and support for CUE Divider, a Windows app that splits CUE album images into FLAC tracks.">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+  <img src="logo.png" alt="">
+  <div>
+    <h1>CUE Divider</h1>
+    <p>Splits CUE album images into separate FLAC tracks on Windows 11. <a href="pl.html" lang="pl">Po polsku</a></p>
+  </div>
+</header>
+
+<h2 id="privacy">Privacy Policy</h2>
+<p><strong>Last updated:</strong> 2 December 2026</p>
+<p class="note">CUE Divider does not collect, store or share any personal data, and it does not connect to the internet. It has no user accounts, no advertising and no analytics.</p>
+<p>The “Buy me a coffee” window has two links to donation websites (buycoffee.to and buymeacoffee.com). They open in your browser only when you click them, and those websites then follow their own privacy policies. A donation is voluntary and unlocks nothing in the app.</p>
+
+<h3>1. Data the app collects</h3>
+<p>None. Your music, its titles and your file names stay on your computer. The app sends nothing to the developer or to anyone else.</p>
+
+<h3>2. Data stored on your computer</h3>
+<div class="table"><table>
+<tr><th>What</th><th>Where</th></tr>
+<tr><td>Your settings, such as the output folder, file name pattern, compression level, theme and language</td><td><code>settings.json</code> in the app's own data folder, which Windows keeps for it</td></tr>
+<tr><td>The FLAC tracks you create, with their tags and cover</td><td>The output folder you choose (by default <code>Music\CUE Divider</code>), or an album subfolder next to the original if you select that</td></tr>
+</table></div>
+<p>While an album is being split, unfinished tracks are kept as temporary files in the output folder. They are renamed when the album passes the check, and removed after an error or when you cancel. If the computer loses power in the middle, files ending in <code>.tmp</code> may stay behind; you can delete them.</p>
+<p>The app keeps no history of the albums you open and writes no log. Uninstalling it removes the settings. The tracks you created stay, and so does the desktop icon if you created one in Settings.</p>
+
+<h3>3. Files the app opens</h3>
+<p>If you add albums from a shared folder on your own network, Windows reads them from there and the app sends them nowhere else.</p>
+<p>The app reads the files and folders you add to it, and looks next to them for the CUE file, the audio file and the cover. It runs as a desktop app with full access to your user account (Windows calls this “full trust”), which it needs to run its audio libraries and to read and write music in folders you choose. It does not change or delete your source files, and it does not use your location, contacts, camera or microphone.</p>
+
+<h3>4. Microsoft</h3>
+<p>The app is distributed through the Microsoft Store and uses components of Windows. Microsoft may process data about installs, updates and crashes under its own privacy statement and your Windows privacy settings. It gives the developer aggregated statistics and crash reports through Partner Center. The app itself adds nothing to them.</p>
+
+<h3>5. Children</h3>
+<p>The app is not directed at children and collects no data from anyone, including children.</p>
+
+<h3>6. Changes to this policy</h3>
+<p>If the app's features change, this policy will be updated before the new version is released. The date at the top shows its latest version.</p>
+
+<h2 id="support">Support and contact</h2>
+<p>Developer: Tomasz Masłowski, <a href="mailto:tomek.maselko@gmail.com">tomek.maselko@gmail.com</a></p>
+<p>When you report a problem, please write which format the album is in (FLAC, WAV, APE or WavPack) and the exact message the app shows. Attaching the <code>.cue</code> file helps. Please do not send music.</p>
+<p>To try the app without your own files, use the <a href="cue-divider-sample-album.zip">sample album</a> (2 MB, generated music, free to use).</p>
+
+<footer>© 2026 Tomasz Masłowski. This website sets no cookies. It is hosted on GitHub Pages; GitHub may log visitors' IP addresses for security under its own privacy statement.</footer>
+</main>
+</body>
+</html>
