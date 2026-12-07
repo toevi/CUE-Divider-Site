@@ -3,21 +3,104 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CUE Divider – Privacy Policy and support</title>
-<meta name="description" content="Privacy policy and support for CUE Divider, a Windows app that splits CUE album images into FLAC tracks.">
+<title>CUE Divider – split CUE album images into FLAC tracks</title>
+<meta name="description" content="CUE Divider splits one-file album images with a CUE sheet into separate FLAC tracks, cut to the exact sample and checked against the original. Free, offline, no ads.">
 <link rel="icon" href="logo.png">
+<link rel="alternate" hreflang="pl" href="pl.html">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
-<header>
-  <img src="logo.png" alt="">
+<nav>
+  <a class="brand" href="index.html"><img src="logo.png" alt="">CUE Divider</a>
+  <a href="#features">Features</a>
+  <a href="#screenshots">Screenshots</a>
+  <a href="#how">How to use</a>
+  <a href="#licence">Licence</a>
+  <a href="#privacy">Privacy</a>
+  <a href="#support">Contact</a>
+  <a href="pl.html" lang="pl">Po polsku</a>
+</nav>
+
+<section class="hero" id="download">
+  <img class="logo" src="logo.png" alt="">
   <div>
     <h1>CUE Divider</h1>
-    <p>Splits CUE album images into separate FLAC tracks on Windows 11. <a href="pl.html" lang="pl">Po polsku</a></p>
+    <p class="lead">Split one-file album images with a CUE sheet into separate FLAC tracks. Cut to the exact sample, and every track is read back and compared with the original.</p>
   </div>
-</header>
+  <div class="buttons">
+    <a class="btn primary" href="https://apps.microsoft.com/detail/9NPGD35441F4"><small>Windows 11</small><strong>Get it from Microsoft Store</strong></a>
+    <span class="btn soon"><small>Linux</small><strong>Coming soon</strong></span>
+  </div>
+  <img class="shot" src="screenshots/en/1-album.png" alt="CUE Divider window with an album, its tracks and cover" width="1600" height="900">
+</section>
 
+<h2 id="features">What it does</h2>
+<div class="features">
+  <div class="card"><h3>Exact, and checked</h3><p>Tracks are cut to the exact sample, so nothing is lost or repeated between them. When the tracks are written, CUE Divider reads them back and compares them with the original. Only then do they appear in the folder.</p></div>
+  <div class="card"><h3>The sound stays the same</h3><p>No resampling, no dithering, no normalisation. FLAC out in the same quality as the original.</p></div>
+  <div class="card"><h3>FLAC, WAV, APE and WavPack</h3><p>Album images in these formats, also high resolution and multichannel. CUE files, and CUE sheets stored inside FLAC, APE and WavPack files.</p></div>
+  <div class="card"><h3>Tags and cover</h3><p>Title, artist, album, year, genre and track number, which you can correct first. The cover goes into every track, or you choose another image.</p></div>
+  <div class="card"><h3>Many albums at once</h3><p>Drop whole folders with subfolders. Discs of one set go to separate folders. Shared folders on your home network work directly.</p></div>
+  <div class="card"><h3>Safe for your collection</h3><p>Your original files are never changed or deleted. If a file is damaged or incomplete, the app tells you and leaves no half-finished album behind.</p></div>
+  <div class="card"><h3>Private</h3><p>Works without the internet. No account, no ads, nothing is collected or sent.</p></div>
+  <div class="card"><h3>Old CUE files</h3><p>Polish, Russian, Japanese and other letters in old CUE files are read correctly, and you can change the text encoding.</p></div>
+</div>
+
+<h2 id="screenshots">Screenshots</h2>
+<div class="gallery">
+  <figure><a href="screenshots/en/1-album.png"><img src="screenshots/en/1-album.png" alt="Check titles, artists and the cover before splitting" width="1600" height="900" loading="lazy"></a><figcaption>Check titles, artists and the cover before splitting</figcaption></figure>
+  <figure><a href="screenshots/en/2-queue.png"><img src="screenshots/en/2-queue.png" alt="Split many albums in one go" width="1600" height="900" loading="lazy"></a><figcaption>Split many albums in one go</figcaption></figure>
+  <figure><a href="screenshots/en/3-done.png"><img src="screenshots/en/3-done.png" alt="Every track is compared bit for bit with the original" width="1600" height="900" loading="lazy"></a><figcaption>Every track is compared bit for bit with the original</figcaption></figure>
+  <figure><a href="screenshots/en/4-settings.png"><img src="screenshots/en/4-settings.png" alt="Choose your own folder and file names" width="1600" height="900" loading="lazy"></a><figcaption>Choose your own folder and file names</figcaption></figure>
+  <figure><a href="screenshots/en/5-light.png"><img src="screenshots/en/5-light.png" alt="Light and dark theme" width="1600" height="900" loading="lazy"></a><figcaption>Light and dark theme</figcaption></figure>
+</div>
+
+<div class="narrow">
+<h2 id="how">How to use</h2>
+<ol class="steps">
+  <li>Drop the CUE file, or a whole music folder, on the window.</li>
+  <li>Check the titles, the artist and the cover.</li>
+  <li>Press <strong>Split</strong>. A green bar tells you that every track is identical to the original.</li>
+</ol>
+<p>No album at hand? Try the <a href="cue-divider-sample-album.zip">sample album</a> (2 MB, generated music, free to use).</p>
+
+<h3>Good to know</h3>
+<ul>
+  <li>You need the CUE file of the album (or a CUE sheet stored inside the audio file). It says where the tracks begin.</li>
+  <li>Windows 11, x64. PCs with an ARM processor run it through Windows emulation. A Linux version is being prepared.</li>
+  <li>The output is FLAC only. MP3 and other lossy files are not accepted, because turning them into FLAC does not bring the quality back.</li>
+  <li>DSD and floating-point audio are not supported. The app does not copy audio CDs; it works on files you already have.</li>
+</ul>
+
+<h2 id="licence">Licence</h2>
+<p>In short (the full agreement decides):</p>
+<ul>
+  <li>CUE Divider is free for private use. No ads, no account, nothing to unlock.</li>
+  <li>The Windows version is distributed only through the Microsoft Store.</li>
+  <li>It is only a tool. It contains no music and downloads none. You are responsible for the origin of the files you open and for how you use the tracks you create.</li>
+  <li>It comes without warranty, as far as the law allows.</li>
+</ul>
+<p>Full text: <a href="legal/EULA_EN.txt">End User License Agreement</a> (<a href="legal/EULA_PL.txt" lang="pl">po polsku</a>).</p>
+<p>Third-party components and their licences:</p>
+<ul>
+  <li><a href="legal/third-party/libFLAC.txt">libFLAC</a> (Xiph.Org Foundation), BSD 3-Clause</li>
+  <li><a href="legal/third-party/WavPack.txt">WavPack</a> (David Bryant), BSD 3-Clause</li>
+  <li><a href="legal/third-party/MonkeysAudio.txt">Monkey's Audio SDK</a> (Matthew T. Ashland), BSD 3-Clause</li>
+  <li><a href="legal/third-party/.NET.txt">.NET</a> (Microsoft), MIT</li>
+  <li><a href="legal/third-party/CommunityToolkit.Mvvm.txt">CommunityToolkit.Mvvm</a> (.NET Foundation), MIT</li>
+  <li><a href="legal/third-party/WindowsAppSDK.txt">Windows App SDK</a> (Microsoft), Microsoft Software License Terms</li>
+  <li><a href="legal/third-party/WindowsSDK.txt">Windows SDK projections</a> (Microsoft), Microsoft Software License Terms</li>
+  <li><a href="legal/third-party/WebView2.txt">WebView2 loader (part of Windows App SDK, not used)</a> (Microsoft), BSD-style</li>
+</ul>
+
+<h2 id="support">Contact and support</h2>
+<p>Developer: Tomasz Masłowski, <a href="mailto:tomek.maselko@gmail.com">tomek.maselko@gmail.com</a></p>
+<p>When you report a problem, please write which format the album is in (FLAC, WAV, APE or WavPack) and the exact message the app shows. Attaching the <code>.cue</code> file helps. Please do not send music.</p>
+<p>To try the app without your own files, use the <a href="cue-divider-sample-album.zip">sample album</a> (2 MB, generated music, free to use).</p>
+<p>If CUE Divider saves you time, you can buy me a coffee. It is voluntary and unlocks nothing: <a href="https://buycoffee.to/toevi">buycoffee.to/toevi</a> · <a href="https://buymeacoffee.com/toevi">buymeacoffee.com/toevi</a></p>
+
+<div class="privacy">
 <h2 id="privacy">Privacy Policy</h2>
 <p><strong>Last updated:</strong> 2 December 2026</p>
 <p class="note">CUE Divider does not collect, store or share any personal data, and it does not connect to the internet. It has no user accounts, no advertising and no analytics.</p>
@@ -47,13 +130,10 @@
 
 <h3>6. Changes to this policy</h3>
 <p>If the app's features change, this policy will be updated before the new version is released. The date at the top shows its latest version.</p>
-
-<h2 id="support">Support and contact</h2>
-<p>Developer: Tomasz Masłowski, <a href="mailto:tomek.maselko@gmail.com">tomek.maselko@gmail.com</a></p>
-<p>When you report a problem, please write which format the album is in (FLAC, WAV, APE or WavPack) and the exact message the app shows. Attaching the <code>.cue</code> file helps. Please do not send music.</p>
-<p>To try the app without your own files, use the <a href="cue-divider-sample-album.zip">sample album</a> (2 MB, generated music, free to use).</p>
+</div>
 
 <footer>© 2026 Tomasz Masłowski. This website sets no cookies. It is hosted on GitHub Pages; GitHub may log visitors' IP addresses for security under its own privacy statement.</footer>
+</div>
 </main>
 </body>
 </html>

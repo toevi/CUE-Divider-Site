@@ -1,0 +1,5 @@
+Windows SDK projections for .NET (Microsoft.Windows.SDK.NET.dll, WinRT.Runtime.dll)
+(c) Microsoft Corporation. All rights reserved.
+
+Used under the Microsoft Windows SDK license terms:
+https://aka.ms/WinSDKLicenseURL
