@@ -16,6 +16,7 @@
   <a href="#features">Features</a>
   <a href="#screenshots">Screenshots</a>
   <a href="#how">How to use</a>
+  <a href="#linux">Linux</a>
   <a href="#licence">Licence</a>
   <a href="#privacy">Privacy</a>
   <a href="#support">Contact</a>
@@ -30,7 +31,7 @@
   </div>
   <div class="buttons">
     <a class="btn primary" href="https://apps.microsoft.com/detail/9NPGD35441F4"><small>Windows 11</small><strong>Get it from Microsoft Store</strong></a>
-    <span class="btn soon"><small>Linux</small><strong>Coming soon</strong></span>
+    <a class="btn primary" href="https://github.com/toevi/CUE-Divider-Linux-Releases/releases/latest"><small>Linux (.deb)</small><strong>Download for Linux</strong></a>
   </div>
   <img class="shot" src="screenshots/en/1-album.png" alt="CUE Divider window with an album, its tracks and cover" width="1600" height="900">
 </section>
@@ -68,21 +69,28 @@
 <h3>Good to know</h3>
 <ul>
   <li>You need the CUE file of the album (or a CUE sheet stored inside the audio file). It says where the tracks begin.</li>
-  <li>Windows 11, x64. PCs with an ARM processor run it through Windows emulation. A Linux version is being prepared.</li>
+  <li>Windows 11, x64. PCs with an ARM processor run it through Windows emulation. Linux: see <a href="#linux">below</a>.</li>
   <li>The output is FLAC only. MP3 and other lossy files are not accepted, because turning them into FLAC does not bring the quality back.</li>
   <li>DSD and floating-point audio are not supported. The app does not copy audio CDs; it works on files you already have.</li>
 </ul>
+
+<h2 id="linux">CUE Divider for Linux</h2>
+<p>For Linux Mint and other Debian-based systems, 64-bit (amd64). Tested on Linux Mint 22.3.</p>
+<p>Download the <code>.deb</code> from GitHub Releases and double-click it, or in a terminal, in the folder with the downloaded file:</p>
+<pre><code>sudo apt install ./cue-divider_*_amd64.deb</code></pre>
+<p>The package adds the project's signed APT repository, so updates appear in your Update Manager. Every release is signed: check <code>SHA256SUMS</code> with the key on the Releases page (fingerprint <code>7B94 EDA6 999D F3F0 E34A&nbsp; 7D3C 8548 DB28 19D9 7E04</code>).</p>
+<p><a class="btn primary" href="https://github.com/toevi/CUE-Divider-Linux-Releases/releases/latest"><small>Linux (.deb)</small><strong>Download for Linux</strong></a></p>
 
 <h2 id="licence">Licence</h2>
 <p>In short (the full agreement decides):</p>
 <ul>
   <li>CUE Divider is free for private use. No ads, no account, nothing to unlock.</li>
-  <li>The Windows version is distributed only through the Microsoft Store.</li>
+  <li>The Windows version is distributed only through the Microsoft Store, the Linux version only through its <a href="https://github.com/toevi/CUE-Divider-Linux-Releases/releases">GitHub Releases</a> page and APT repository.</li>
   <li>It is only a tool. It contains no music and downloads none. You are responsible for the origin of the files you open and for how you use the tracks you create.</li>
   <li>It comes without warranty, as far as the law allows.</li>
 </ul>
-<p>Full text: <a href="legal/EULA_EN.txt">End User License Agreement</a> (<a href="legal/EULA_PL.txt" lang="pl">po polsku</a>).</p>
-<p>Third-party components and their licences:</p>
+<p>Full text: <a href="legal/EULA_EN.txt">End User License Agreement for Windows</a> (<a href="legal/EULA_PL.txt" lang="pl">po polsku</a>) and <a href="legal/linux/EULA_EN.txt">for Linux</a> (<a href="legal/linux/EULA_PL.txt" lang="pl">po polsku</a>).</p>
+<p>Third-party components of the Windows version and their licences:</p>
 <ul>
   <li><a href="legal/third-party/libFLAC.txt">libFLAC</a> (Xiph.Org Foundation), BSD 3-Clause</li>
   <li><a href="legal/third-party/WavPack.txt">WavPack</a> (David Bryant), BSD 3-Clause</li>
@@ -93,6 +101,7 @@
   <li><a href="legal/third-party/WindowsSDK.txt">Windows SDK projections</a> (Microsoft), Microsoft Software License Terms</li>
   <li><a href="legal/third-party/WebView2.txt">WebView2 loader (part of Windows App SDK, not used)</a> (Microsoft), BSD-style</li>
 </ul>
+<p>Third-party components of the Linux version: <a href="legal/linux/third-party/Avalonia.txt">Avalonia</a>, <a href="legal/linux/third-party/SkiaSharp.txt">SkiaSharp and HarfBuzzSharp</a>, <a href="legal/linux/third-party/Tmds.DBus.Protocol.txt">Tmds.DBus.Protocol</a>, <a href="legal/linux/third-party/NET.txt">.NET</a>, <a href="legal/linux/third-party/CommunityToolkit.Mvvm.txt">CommunityToolkit.Mvvm</a> (MIT), <a href="legal/linux/third-party/Inter.txt">Inter font</a> (SIL OFL 1.1), Monkey's Audio SDK (BSD 3-Clause, see above). libFLAC and WavPack come from your system's repositories.</p>
 
 <h2 id="support">Contact and support</h2>
 <p>Developer: Tomasz Masłowski, <a href="mailto:tomek.maselko@gmail.com">tomek.maselko@gmail.com</a></p>
