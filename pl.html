@@ -111,7 +111,7 @@
 
 <div class="privacy">
 <h2 id="privacy">Polityka prywatności</h2>
-<p><strong>Ostatnia zmiana:</strong> 2 grudnia 2026</p>
+<p><strong>Ostatnia zmiana:</strong> 7 grudnia 2026</p>
 <p class="note">CUE Divider nie zbiera, nie przechowuje i nie udostępnia danych osobowych oraz nie łączy się z internetem. Nie ma kont, reklam ani analityki.</p>
 <p>Okno „Postaw mi kawę” ma dwa odnośniki do serwisów z darowiznami (buycoffee.to i buymeacoffee.com). Otwierają się w przeglądarce dopiero po kliknięciu, a serwisy te działają według własnych zasad ochrony prywatności. Darowizna jest dobrowolna i niczego w programie nie odblokowuje.</p>
 
@@ -134,10 +134,20 @@
 <h3>4. Microsoft</h3>
 <p>Program jest rozprowadzany przez Microsoft Store i używa składników systemu Windows. Microsoft może przetwarzać dane o instalacjach, aktualizacjach i awariach na podstawie własnych zasad ochrony prywatności i Twoich ustawień prywatności w Windows. Autor dostaje w Partner Center zbiorcze statystyki i raporty awarii. Sam program niczego do nich nie dodaje.</p>
 
-<h3>5. Dzieci</h3>
+<h3>5. Wersja dla Linuksa</h3>
+<p>CUE Divider dla Linuksa działa tak samo i niczego nie zbiera. Dotyczą go punkty 1–3, z tymi różnicami:</p>
+<ul>
+  <li>Ustawienia są w <code>~/.config/CueDivider/settings.json</code>. Utwory trafiają domyślnie do folderu <code>CUE Divider</code> w Twoim folderze z muzyką. Usunięcie paczki nie kasuje pliku ustawień; możesz go usunąć sam.</li>
+  <li>Jeśli utworzysz w Ustawieniach ikonę na pulpicie, program zapisze plik <code>cue-divider.desktop</code> w folderze pulpitu.</li>
+  <li>W trakcie podziału albumów program prosi system, by nie usypiał komputera (<code>systemd-inhibit</code>), a po zakończeniu znowu na to pozwala.</li>
+  <li>Paczka dodaje repozytorium APT projektu (<code>/etc/apt/sources.list.d/cue-divider.list</code>) i klucz, którym jest podpisane. Menedżer pakietów systemu pobiera potem listy pakietów i aktualizacje z GitHub Pages (<code>toevi.github.io</code>), jak z każdego innego repozytorium, a GitHub może zapisywać Twój adres IP według własnych zasad ochrony prywatności. Sam program niczego nie wysyła. Usunięcie paczki usuwa wpis repozytorium.</li>
+  <li>Wersja dla Linuksa nie jest rozprowadzana przez Microsoft Store, więc punkt 4 jej nie dotyczy.</li>
+</ul>
+
+<h3>6. Dzieci</h3>
 <p>Program nie jest kierowany do dzieci i nie zbiera danych od nikogo, także od dzieci.</p>
 
-<h3>6. Zmiany</h3>
+<h3>7. Zmiany</h3>
 <p>Jeśli zmienią się funkcje programu, polityka zostanie zaktualizowana przed wydaniem nowej wersji. Data na górze wskazuje ostatnią wersję. W razie rozbieżności rozstrzyga tekst angielski.</p>
 </div>
 

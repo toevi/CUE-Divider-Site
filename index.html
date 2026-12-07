@@ -111,7 +111,7 @@
 
 <div class="privacy">
 <h2 id="privacy">Privacy Policy</h2>
-<p><strong>Last updated:</strong> 2 December 2026</p>
+<p><strong>Last updated:</strong> 7 December 2026</p>
 <p class="note">CUE Divider does not collect, store or share any personal data, and it does not connect to the internet. It has no user accounts, no advertising and no analytics.</p>
 <p>The “Buy me a coffee” window has two links to donation websites (buycoffee.to and buymeacoffee.com). They open in your browser only when you click them, and those websites then follow their own privacy policies. A donation is voluntary and unlocks nothing in the app.</p>
 
@@ -134,10 +134,20 @@
 <h3>4. Microsoft</h3>
 <p>The app is distributed through the Microsoft Store and uses components of Windows. Microsoft may process data about installs, updates and crashes under its own privacy statement and your Windows privacy settings. It gives the developer aggregated statistics and crash reports through Partner Center. The app itself adds nothing to them.</p>
 
-<h3>5. Children</h3>
+<h3>5. Linux version</h3>
+<p>CUE Divider for Linux works the same way and collects nothing. Sections 1 to 3 apply to it, with these differences:</p>
+<ul>
+  <li>The settings are in <code>~/.config/CueDivider/settings.json</code>. Tracks go by default to the <code>CUE Divider</code> folder in your Music folder. Removing the package does not delete the settings file; you can delete it yourself.</li>
+  <li>If you create the desktop icon in Settings, the app writes <code>cue-divider.desktop</code> to your desktop folder.</li>
+  <li>While albums are being split, the app asks the system not to go to sleep (<code>systemd-inhibit</code>) and lets it sleep again when it is done.</li>
+  <li>The package adds the project's APT repository (<code>/etc/apt/sources.list.d/cue-divider.list</code>) and the key that signs it. Your system's package manager then downloads the package lists and updates from GitHub Pages (<code>toevi.github.io</code>), as from any other repository, and GitHub may log your IP address under its own privacy statement. The app itself sends nothing. Removing the package removes the repository entry.</li>
+  <li>The Linux version is not distributed through the Microsoft Store, so section 4 does not apply to it.</li>
+</ul>
+
+<h3>6. Children</h3>
 <p>The app is not directed at children and collects no data from anyone, including children.</p>
 
-<h3>6. Changes to this policy</h3>
+<h3>7. Changes to this policy</h3>
 <p>If the app's features change, this policy will be updated before the new version is released. The date at the top shows its latest version.</p>
 </div>
 
