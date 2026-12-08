@@ -1,6 +1,6 @@
 CUE Divider - UMOWA LICENCYJNA UŻYTKOWNIKA KOŃCOWEGO (EULA)
 
-Wersja: 1.0 (2026-12-02)
+Wersja: 1.1 (2026-12-08)
 
 Licencjodawca: Tomasz Masłowski (toevi), kontakt: tomek.maselko@gmail.com
 
@@ -84,8 +84,8 @@ Teksty licencji albo odnośniki do nich są w aplikacji (Pomoc) i w folderze Lic
 7. PRYWATNOŚĆ
 
 Oprogramowanie działa bez internetu. Nie zbiera danych osobowych i nie ma kont, reklam ani
-analityki. Odnośniki do darowizn otwierają się w przeglądarce dopiero po kliknięciu; darowizna
-jest dobrowolna i niczego nie odblokowuje. Szczegóły opisuje Polityka prywatności, do której
+analityki. Jedyny odnośnik w Oprogramowaniu, do strony autora tmfgroup.dev, otwiera się
+w przeglądarce dopiero po kliknięciu. Szczegóły opisuje Polityka prywatności, do której
 prowadzi strona Oprogramowania w Microsoft Store.
 
 

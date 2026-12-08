@@ -1,6 +1,6 @@
 CUE Divider - END USER LICENSE AGREEMENT
 
-Version: 1.0 (2026-12-02)
+Version: 1.1 (2026-12-08)
 
 Licensor: Tomasz Masłowski (toevi), contact: tomek.maselko@gmail.com
 
@@ -83,8 +83,8 @@ folder of the application package.
 7. PRIVACY
 
 The Software works offline. It collects no personal data and has no accounts, advertising
-or analytics. The donation links open in your browser only when you click them; a donation
-is voluntary and unlocks nothing. Details are in the Privacy Policy linked on the Software's
+or analytics. The only link in the Software, to the author's website tmfgroup.dev, opens in
+your browser only when you click it. Details are in the Privacy Policy linked on the Software's
 Microsoft Store page.
 
 
